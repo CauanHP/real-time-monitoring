@@ -376,14 +376,3 @@ spec:
 
 Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para detalhes.
 
-## 👨‍💻 Autor
-
-[Seu Nome] - [seu.email@exemplo.com]
-
-## 🙏 Agradecimentos
-
-- FastAPI por um framework incrível
-- Streamlit por dashboards interativos
-- Redis por performance e confiabilidade
-- Plotly por visualizações incríveis
-
